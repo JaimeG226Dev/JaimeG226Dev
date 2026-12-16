@@ -20,7 +20,7 @@ Me gusta hacer herramientas pequeñas, gratuitas y bien acabadas que resuelven u
 
 ### ☕ Proyectos en Java
 
-- **[GestionMusical](https://github.com/JaimeG226Dev/GestionMusical)**: gestión de ventas y stock de una tienda de instrumentos musicales.
+- **[GestionMusical](https://github.com/JaimeG226Dev/GestionMusical)**: gestión de ventas y stock de una tienda de instrumentos musicales, con informes en PDF y Excel. [Descargar](https://github.com/JaimeG226Dev/GestionMusical/releases/latest)
 - **[Hotel_MVC](https://github.com/JaimeG226Dev/Hotel_MVC)**: gestión de un hotel con el patrón MVC.
 
 ### 🛠️ Con qué trabajo
