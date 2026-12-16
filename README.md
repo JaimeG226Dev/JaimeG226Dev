@@ -1,7 +1,7 @@
 <img src="assets/cabecera.png" width="100%" alt="Jaime González · Desarrollador iOS y macOS · Sistemas y redes">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-098a073a7"><img src="https://img.shields.io/badge/LinkedIn-Jaime_González-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-098a073a7"><img src="https://img.shields.io/badge/LinkedIn-Jaime_González-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Disponible-para_trabajar-2ea043?style=for-the-badge" alt="Disponible para trabajar">
   <img src="https://img.shields.io/badge/Salamanca-España-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Salamanca, España">
 </p>
@@ -14,8 +14,9 @@ Me gusta hacer herramientas útiles y bien acabadas, y llevarlas de principio a 
 
 - 🚀 **5 apps publicadas** con documentación y capturas; las de Mac, listas para descargar.
 - 🔧 **Integración a bajo nivel con macOS**: sensores y ventiladores (SMC, IOKit), gestos del Magic Mouse (MultitouchSupport), widgets (WidgetKit) y limpieza segura del disco.
-- 🖥️ **Administración de sistemas** Linux, Windows y macOS: dominios, LDAP, contenedores con Docker y monitorización con Icinga.
-- 🌐 **Técnico de redes y hardware**: montaje, diagnóstico y mantenimiento de equipos y redes.
+- 🖥️ **Administración de sistemas** Linux, Windows y macOS: dominios con Active Directory, LDAP, contenedores con Docker y monitorización con Icinga.
+- 🌐 **Técnico de redes**: configuración de switches y routers, VLAN y redes Wi-Fi, y cableado y documentación de instalaciones.
+- 🔩 **Técnico de hardware**: montaje, diagnóstico y reparación, mantenimiento de equipos y soporte a usuarios.
 - 🛡️ **Código cuidadoso y abierto**: protecciones para que el usuario no pueda estropear nada, pruebas automáticas y todo el código publicado en GitHub.
 - 🎯 **Busco** un puesto como desarrollador **iOS/macOS**. También me interesan puestos de **administración de sistemas**, **redes** o con **Java** y **Python**.
 - 🌍 Hablo **español** e **inglés**.
@@ -86,16 +87,21 @@ Me gusta hacer herramientas útiles y bien acabadas, y llevarlas de principio a 
 
 **Sistemas**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Dominios](https://img.shields.io/badge/Dominios-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square)
 ![LDAP](https://img.shields.io/badge/LDAP-4B5563?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Icinga](https://img.shields.io/badge/Icinga-06062C?style=flat-square&logo=icinga&logoColor=white)
 
 **Redes y hardware**<br>
-![Redes](https://img.shields.io/badge/Redes-0E7490?style=flat-square)
-![Hardware](https://img.shields.io/badge/Hardware-4B5563?style=flat-square)
+![Switches y routers](https://img.shields.io/badge/Switches_y_routers-0E7490?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-0E7490?style=flat-square)
+![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0E7490?style=flat-square)
+![Cableado](https://img.shields.io/badge/Cableado_y_documentación-0E7490?style=flat-square)
+![Montaje y reparación](https://img.shields.io/badge/Montaje_y_reparación-4B5563?style=flat-square)
+![Mantenimiento](https://img.shields.io/badge/Mantenimiento_de_equipos-4B5563?style=flat-square)
+![Soporte](https://img.shields.io/badge/Soporte_a_usuarios-4B5563?style=flat-square)
 
 **Herramientas**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
