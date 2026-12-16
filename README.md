@@ -1,7 +1,7 @@
 <img src="assets/cabecera.png" width="100%" alt="Jaime González · Desarrollador iOS y macOS · Sistemas y redes">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-098a073a7"><img src="https://img.shields.io/badge/LinkedIn-Jaime_González-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-dev"><img src="https://img.shields.io/badge/LinkedIn-Jaime_González-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Disponible-para_trabajar-2ea043?style=for-the-badge" alt="Disponible para trabajar">
   <img src="https://img.shields.io/badge/Salamanca-España-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Salamanca, España">
 </p>
@@ -109,4 +109,4 @@ Me gusta hacer herramientas útiles y bien acabadas, y llevarlas de principio a 
 
 ## 📫 Contacto
 
-¿Tienes una oferta o un proyecto en el que pueda encajar? Escríbeme por **[LinkedIn](https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-098a073a7)**.
+¿Tienes una oferta o un proyecto en el que pueda encajar? Escríbeme por **[LinkedIn](https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-dev)**.
