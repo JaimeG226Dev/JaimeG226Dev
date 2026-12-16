@@ -1,4 +1,4 @@
-<img src="assets/cabecera.png" width="100%" alt="Jaime González · Desarrollador iOS y macOS · Java · Python · Sistemas">
+<img src="assets/cabecera.png" width="100%" alt="Jaime González · Desarrollador iOS y macOS · Sistemas y redes">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jaime-gonz%C3%A1lez-hern%C3%A1ndez-098a073a7"><img src="https://img.shields.io/badge/LinkedIn-Jaime_González-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -8,14 +8,16 @@
 
 ## 👋 Sobre mí
 
-Soy desarrollador de **apps nativas para iOS y macOS** con Swift y SwiftUI. También trabajo con **Java**, **Python** y **administración de sistemas**.
+Soy desarrollador de **apps nativas para iOS y macOS** con Swift y SwiftUI, **administrador de sistemas** y **técnico de redes y hardware**. También programo en **Java** y **Python**.
 
 Me gusta hacer herramientas útiles y bien acabadas, y llevarlas de principio a fin: diseño, código, pruebas, documentación y publicación.
 
 - 🚀 **5 apps publicadas** con documentación y capturas; las de Mac, listas para descargar.
 - 🔧 **Integración a bajo nivel con macOS**: sensores y ventiladores (SMC, IOKit), gestos del Magic Mouse (MultitouchSupport), widgets (WidgetKit) y limpieza segura del disco.
+- 🖥️ **Administración de sistemas** Linux, Windows y macOS: dominios, LDAP, contenedores con Docker y monitorización con Icinga.
+- 🌐 **Técnico de redes y hardware**: montaje, diagnóstico y mantenimiento de equipos y redes.
 - 🛡️ **Código cuidadoso y abierto**: protecciones para que el usuario no pueda estropear nada, pruebas automáticas y todo el código publicado en GitHub.
-- 🎯 **Busco** un puesto como desarrollador **iOS/macOS**. También me interesan puestos con **Java**, **Python** o de **administración de sistemas**.
+- 🎯 **Busco** un puesto como desarrollador **iOS/macOS**. También me interesan puestos de **administración de sistemas**, **redes** o con **Java** y **Python**.
 - 🌍 Hablo **español** e **inglés**.
 
 ## 🚀 Proyectos destacados
@@ -82,9 +84,20 @@ Me gusta hacer herramientas útiles y bien acabadas, y llevarlas de principio a 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Sistemas y herramientas**<br>
+**Sistemas**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Administración de sistemas](https://img.shields.io/badge/Administración_de_sistemas-4B5563?style=flat-square&logo=serverfault&logoColor=white)
+![Dominios](https://img.shields.io/badge/Dominios-0078D4?style=flat-square&logo=windows&logoColor=white)
+![LDAP](https://img.shields.io/badge/LDAP-4B5563?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Icinga](https://img.shields.io/badge/Icinga-06062C?style=flat-square&logo=icinga&logoColor=white)
+
+**Redes y hardware**<br>
+![Redes](https://img.shields.io/badge/Redes-0E7490?style=flat-square)
+![Hardware](https://img.shields.io/badge/Hardware-4B5563?style=flat-square)
+
+**Herramientas**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
